@@ -4,6 +4,8 @@ A single-channel, amplitude-modulated walkie-talkie operating at **27.002 MHz**,
 
 > EEE 211 – Analog Electronics, Bilkent University (Spring 2026)
 
+![Completed TRC-11 board](docs/images/trc11_board.jpg)
+
 ## System overview
 
 ```
@@ -31,8 +33,26 @@ A single-channel, amplitude-modulated walkie-talkie operating at **27.002 MHz**,
 | 8 | **Transmitter oscillator**, AM generation, **receiver mixer** | 27 MHz crystal oscillator trimmed to 27.002 MHz |
 | 9 | **Antenna tuning** and over-the-air test | Monopole antenna, series inductor cancels capacitive reactance |
 
+## Measurements & simulations
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/mic_amplifier_response.jpg" width="100%"><br><sub>Microphone amplifier – measured gain vs. frequency</sub></td>
+    <td width="50%"><img src="docs/images/crystal_filter_response.jpg" width="100%"><br><sub>15 MHz crystal filter – narrowband response</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/tx_amplifier_ltspice.jpg" width="100%"><br><sub>Transmitter amplifier (2N2222 + supply modulator) in LTspice</sub></td>
+    <td><img src="docs/images/tx_output_transformer.jpg" width="100%"><br><sub>Hand-wound toroidal output transformer</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/passband_sweep_scope.jpg" width="100%"><br><sub>Passband observed with a frequency sweep (XY mode)</sub></td>
+    <td><img src="docs/images/am_output.jpg" width="100%"><br><sub>Amplitude-modulated output</sub></td>
+  </tr>
+</table>
+
 ## Repository contents
 - `ltspice/` – simulations for the first IF amplifier stage and the transmitter amplifier
+- `docs/images/` – measurement plots and photos from the lab work
 
 ## Tools
 LTspice · Tektronix oscilloscope · RF signal generator · soldering station
